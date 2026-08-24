@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CAC Chariots of Fire</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body>
+
+  <!-- Loading Animation Overlay -->
+  <div id="loader">
+    <div class="spinner"></div>
+    <p>CAC Chariots of Fire</p>
+  </div>
+
+  <!-- Navigation Bar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo-container">
+        <img src="logo.png" alt="CAC Chariots of Fire Logo" class="logo">
+        <span class="brand-name">CAC Chariots of Fire</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#videos">Videos</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Home / Hero Section -->
+    <section id="home" class="scroll-section hero">
+      <div class="hero-content">
+        <h1>Welcome to CAC Chariots of Fire</h1>
+        <p>Experiencing the presence, power, and glory of God.</p>
+        <a href="#events" class="btn">Join Our Services</a>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="scroll-section">
+      <div class="container">
+        <h2>About Our Church</h2>
+        <p>At Christ Apostolic Church (Chariots of Fire), we are committed to spreading the Gospel of Jesus Christ, building a vibrant faith-filled community, and empowering lives through prayer, worship, and the Word of God.</p>
+      </div>
+    </section>
+
+    <!-- Events Page / Section -->
+    <section id="events" class="scroll-section bg-light">
+      <div class="container">
+        <h2>Upcoming Events</h2>
+        <div class="grid event-grid">
+          <div class="card">
+            <span class="date">Every Sunday | 9:00 AM</span>
+            <h3>Sunday Glory Service</h3>
+            <p>Join us for an uplifting time of worship, powerful prayer, and practical teachings from the Word.</p>
+          </div>
+          <div class="card">
+            <span class="date">Every Wednesday | 5:00 PM</span>
+            <h3>Mid-Week Revival & Bible Study</h3>
+            <p>Deepen your understanding of Scripture and re-ignite your spiritual walk.</p>
+          </div>
+          <div class="card">
+            <span class="date">Last Friday of the Month | 10:00 PM</span>
+            <h3>Night of Chariots & Fire</h3>
+            <p>A monthly vigil dedicated to spiritual breakthrough, deliverance, and prophetic prayer.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<!-- Featured Gallery Section (Homepage - 8 Images) -->
+    <section id="gallery-preview" class="scroll-section">
+      <div class="container">
+        <h2>Photo Highlights</h2>
+        <p>Glimpses of God's presence, worship, and fellowship in our services.</p>
+        
+        <div class="gallery-grid">
+          <div class="gallery-item">
+            <img src="images/gallery-1.jpg" alt="Sunday Worship Service" loading="lazy">
+            <div class="gallery-overlay"><span>Sunday Worship</span></div>
+          </div>
+          <div class="gallery-item">
+            <img src="images/gallery-2.jpg" alt="Choir Ministration" loading="lazy">
+            <div class="gallery-overlay"><span>Choir Ministration</span></div>
+          </div>
+          <div class="gallery-item">
+            <img src="images/gallery-3.jpg" alt="Prayer Session" loading="lazy">
+            <div class="gallery-overlay"><span>Power Night Vigil</span></div>
+          </div>
+          <div class="gallery-item">
+            <img src="images/gallery-4.jpg" alt="Youth Fellowship" loading="lazy">
+            <div class="gallery-overlay"><span>Youth Fellowship</span></div>
+          </div>
+          <div class="gallery-item">
+            <img src="images/gallery-5.jpg" alt="Children Sunday School" loading="lazy">
+            <div class="gallery-overlay"><span>Children Ministry</span></div>
+          </div>
+          <div class="gallery-item">
+            <img src="images/gallery-6.jpg" alt="Baptism Service" loading="lazy">
+            <div class="gallery-overlay"><span>Water Baptism</span></div>
+          </div>
+          <div class="gallery-item">
+            <img src="images/gallery-7.jpg" alt="Community Outreach" loading="lazy">
+            <div class="gallery-overlay"><span>Evangelism & Outreach</span></div>
+          </div>
+          <div class="gallery-item">
+            <img src="images/gallery-8.jpg" alt="Church Building" loading="lazy">
+            <div class="gallery-overlay"><span>Sanctuary</span></div>
+          </div>
+        </div>
+
+        <div class="gallery-action">
+          <button id="open-gallery-btn" class="btn">View Full Gallery Page</button>
+        </div>
+      </div>
+    </section>
+
+        <!-- Videos Page / Section -->
+            <section id="videos" class="scroll-section">
+              <div class="container">
+                <h2>Sermons & Media</h2>
+
+                <!-- Video Grid with Expandable Cards -->
+                <div class="grid video-grid">
+                  <div class="video-card" data-video-id="dQw4w9WgXcQ" data-title="The Power of Faith" data-description="Sunday Service Message by Pastor. Explore how unwavering faith opens doors of divine breakthrough.">
+                    <div class="video-thumbnail">
+                      <img src="https://img.youtube.com/vi/wjhDwchR2RI/hqdefault.jpg" alt="The Power of Faith">
+                      <div class="play-btn-overlay">&#9658;</div>
+                    </div>
+                    <h3>The Power of Faith</h3>
+                    <p>Sunday Service Message</p>
+                  </div>
+
+                  <div class="video-card" data-video-id="dQw4w9WgXcQ" data-title="Walking in Divine Purpose" data-description="Mid-Week Revival Message. Discover God's unique calling and vision for your life.">
+                    <div class="video-thumbnail">
+                      <img src="https://img.youtube.com/vi/UMKDEavXh_c/hqdefault.jpg" alt="Walking in Divine Purpose">
+                      <div class="play-btn-overlay">&#9658;</div>
+                    </div>
+                    <h3>Walking in Divine Purpose</h3>
+                    <p>Mid-Week Revival Message</p>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+          <!-- Expanded Video Full-Screen Modal -->
+          <div id="video-modal" class="modal-overlay" aria-hidden="true">
+            <div class="modal-content video-modal-content">
+              <button id="close-video-btn" class="close-btn" aria-label="Close Video">&times;</button>
+              
+              <div class="expanded-video-container">
+                <div class="video-responsive">
+                  <iframe id="expanded-video-player" src="" title="Sermon Player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+              </div>
+
+              <div class="expanded-video-info">
+                <h2 id="expanded-video-title">Sermon Title</h2>
+                <p id="expanded-video-desc">Sermon description and notes will appear here.</p>
+              </div>
+            </div>
+          </div>
+
+<!-- Giving / Account Number Section -->
+    <section id="giving" class="scroll-section bg-light">
+      <div class="container">
+        <h2>Tithes, Offerings & Giving</h2>
+        <p>Support the ministry and work of God at CAC Chariots of Fire.</p>
+        
+        <div class="bank-card">
+          <div class="bank-header">
+            <h3>Bank Account Details</h3>
+          </div>
+          <div class="bank-details">
+            <p><strong>Bank Name:</strong> First Bank Nigeria</p>
+            <p><strong>Account Name:</strong> CAC Chariots of Fire</p>
+            <p><strong>Account Number:</strong> <span class="account-number">1234567890</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Social Media Section -->
+    <section id="socials" class="scroll-section">
+      <div class="container">
+        <h2>Connect With Us</h2>
+        <p>Follow our official handles to stay updated with daily prayers and service updates.</p>
+        
+        <div class="social-grid">
+          <!-- Facebook Handle -->
+          <a href="https://facebook.com/cacchariotsoffire" target="_blank" rel="noopener noreferrer" class="social-card fb">
+            <svg class="social-icon" viewBox="0 0 24 24">
+              <path fill="currentColor" d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+            </svg>
+            <div class="social-info">
+              <h3>Facebook</h3>
+              <p>@cacchariotsoffire</p>
+            </div>
+          </a>
+
+          <!-- TikTok Handle -->
+          <a href="https://tiktok.com/@cacchariotsoffire" target="_blank" rel="noopener noreferrer" class="social-card tt">
+            <svg class="social-icon" viewBox="0 0 24 24">
+              <path fill="currentColor" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.82.56-1.36 1.47-1.41 2.47-.09 1.17.43 2.36 1.35 3.05.86.66 2.03.88 3.07.57 1.05-.29 1.93-1.09 2.29-2.13.23-.65.33-1.36.33-2.06V.02z"/>
+            </svg>
+            <div class="social-info">
+              <h3>TikTok</h3>
+              <p>@cacchariotsoffire</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="scroll-section bg-light">
+      <div class="container">
+        <h2>Contact Us</h2>
+        <p>We would love to welcome you to any of our services.</p>
+        <div class="contact-info">
+          <p><strong>Email:</strong> info@cacchariotsoffire.org</p>
+          <p><strong>Phone:</strong> +1 (555) 019-2834</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+<!-- Full Gallery Full-Screen Modal Overlay -->
+  <div id="full-gallery-modal" class="modal-overlay" aria-hidden="true">
+    <div class="modal-content">
+      <button id="close-gallery-btn" class="close-btn" aria-label="Close Gallery">&times;</button>
+      <div class="gallery-header">
+        <h2>CAC Chariots of Fire — Media Gallery</h2>
+        <p>Explore full coverage of our conventions, programs, and church life.</p>
+      </div>
+      
+      <div class="full-gallery-grid">
+        <div class="gallery-card"><img src="images/full-1.jpg" alt="Worship Team" loading="lazy"></div>
+        <div class="gallery-card"><img src="images/full-2.jpg" alt="Pastor Preaching" loading="lazy"></div>
+        <div class="gallery-card"><img src="images/full-3.jpg" alt="Congregation Praying" loading="lazy"></div>
+        <div class="gallery-card"><img src="images/full-4.jpg" alt="Special Anointing Service" loading="lazy"></div>
+        <div class="gallery-card"><img src="images/full-5.jpg" alt="Outdoor Revival" loading="lazy"></div>
+        <div class="gallery-card"><img src="images/full-6.jpg" alt="Ordination Service" loading="lazy"></div>
+        <div class="gallery-card"><img src="images/full-7.jpg" alt="Women Fellowship" loading="lazy"></div>
+        <div class="gallery-card"><img src="images/full-8.jpg" alt="Men's Breakfast" loading="lazy"></div>
+        <div class="gallery-card"><img src="images/full-9.jpg" alt="Drama Ministry" loading="lazy"></div>
+        <div class="gallery-card"><img src="images/full-10.jpg" alt="Christmas Concert" loading="lazy"></div>
+        <div class="gallery-card"><img src="images/full-11.jpg" alt="New Year Eve Vigil" loading="lazy"></div>
+        <div class="gallery-card"><img src="images/full-12.jpg" alt="Leadership Retreat" loading="lazy"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Single Image Lightbox Preview Modal -->
+  <div id="lightbox-modal" class="modal-overlay lightbox-overlay" aria-hidden="true">
+    <button id="close-lightbox-btn" class="close-btn" aria-label="Close Image">&times;</button>
+    <img id="lightbox-img" src="" alt="Expanded View">
+    <p id="lightbox-caption"></p>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; CAC Chariots of Fire. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
